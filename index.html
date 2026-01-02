@@ -1,80 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elshod Toxirov Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elshod Toxirov | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Elshod Toxirov</h1>
-    <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <section class="hero">
-    <h2>Hello, I'm Elshod Toxirov</h2>
-    <p>I design and develop modern, responsive websites and user experiences. Welcome to my portfolio!</p>
-    <a href="#projects" class="btn">View My Work</a>
-  </section>
+<header>
+  <h1>Elshod Toxirov</h1>
 
-  <section id="about" class="about">
-    <h2>About Me</h2>
-    <p>I like front-end development. For many years I have been learning different web technologies and practicing them by creating different templates and tasks for myself. I always try to create different and attractive design templates and also coding their contents. I really like coding, designing web templates and trying great web pages, animations, effects and others like that.</p>
-  </section>
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
 
-  <section id="projects" class="projects">
-    <h2>My Projects</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <div class="project-img">
-          <img src="https://source.unsplash.com/400x300/?website" alt="Project 1">
-        </div>
-        <h3>Project One</h3>
-        <p>A modern web application built with HTML, CSS, and JavaScript featuring responsive design and interactive elements.</p>
-      </div>
-      <div class="project-card">
-        <div class="project-img">
-          <img src="https://source.unsplash.com/400x300/?app" alt="Project 2">
-        </div>
-        <h3>Project Two</h3>
-        <p>An innovative mobile app design with smooth animations and user-friendly interface for optimal experience.</p>
-      </div>
-      <div class="project-card">
-        <div class="project-img">
-          <img src="https://source.unsplash.com/400x300/?portfolio" alt="Project 3">
-        </div>
-        <h3>Project Three</h3>
-        <p>A personal portfolio website demonstrating clean layout, interactive UI elements, and responsive features.</p>
-      </div>
+  <nav>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <h2>Hello, I'm Elshod Toxirov</h2>
+  <p>Front-End Developer creating modern and responsive websites.</p>
+  <a href="#projects" class="btn">View My Work</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate Front-End Developer who enjoys building modern,
+    responsive and user-friendly websites. I work mainly with HTML, CSS
+    and JavaScript, focusing on clean code, smooth animations and good
+    user experience. I constantly practice by creating templates,
+    landing pages and web applications to improve my skills.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="projects">
+  <h2>My Skills</h2>
+
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <h3>Frontend</h3>
+      <p>
+        HTML5 <br>
+        CSS3 <br>
+        JavaScript <br>
+        Responsive Design
+      </p>
     </div>
-  </section>
 
-  <section id="contact" class="contact">
-    <h2>Contact Me</h2>
-    <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea rows="5" placeholder="Your Message" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-  </section>
-  <section id="contact" class="section contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:@mail.com">elshodtoxirov29@gmail.com</a></p>
-      <p>Telegram: <a href="https://t.me/username">@TheXaccer</a></p>
-      <p>GitHub: <a href="https://github.com/username">github.com/elshod45</a></p>
-    </section>
+    <div class="project-card">
+      <h3>Frameworks</h3>
+      <p>
+        React <br>
+        Vite <br>
+        Bootstrap <br>
+        Tailwind (basic)
+      </p>
+    </div>
 
-  <footer>
-    &copy; 2026 Elshod Toxirov. All rights reserved.
-  </footer>
+    <div class="project-card">
+      <h3>Tools</h3>
+      <p>
+        Git & GitHub <br>
+        VS Code <br>
+        Figma <br>
+        Chrome DevTools
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+  <h2>My Projects</h2>
+
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80" alt="">
+      </div>
+      <h3>Portfolio Website</h3>
+      <p>Personal portfolio with modern UI and responsive design.</p>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80" alt="">
+      </div>
+      <h3>Web Application</h3>
+      <p>Interactive web application built with JavaScript.</p>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800&q=80" alt="">
+      </div>
+      <h3>Landing Page</h3>
+      <p>Landing page with animations and clean layout.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button class="btn" type="submit">Send Message</button>
+  </form>
+
+  <br>
+
+  <p>Email: <a href="mailto:elshodtoxirov29@gmail.com">elshodtoxirov29@gmail.com</a></p>
+  <p>Telegram: <a href="https://t.me/TheXaccer">@TheXaccer</a></p>
+  <p>GitHub: <a href="https://github.com/elshod45">github.com/elshod45</a></p>
+</section>
+
+<footer>
+  © 2026 Elshod Toxirov. All rights reserved.
+</footer>
+
 </body>
 </html>

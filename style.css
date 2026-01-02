@@ -1,3 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -16,6 +20,7 @@ a {
   color: inherit;
 }
 
+/* HEADER */
 header {
   display: flex;
   justify-content: space-between;
@@ -51,28 +56,26 @@ nav ul li a:hover {
   color: #00ffff;
 }
 
+/* HERO */
 .hero {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url("https://source.unsplash.com/1600x900/?tech") no-repeat center
-      center/cover;
+  background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url("https://source.unsplash.com/1600x900/?tech") center/cover no-repeat;
   text-align: center;
 }
 
 .hero h2 {
   font-size: 3rem;
   margin-bottom: 20px;
-  animation: fadeInDown 1s ease forwards;
 }
 
 .hero p {
   font-size: 1.2rem;
   max-width: 600px;
-  animation: fadeInUp 1s ease forwards;
 }
 
 .btn {
@@ -84,7 +87,6 @@ nav ul li a:hover {
   font-weight: 600;
   border-radius: 50px;
   transition: 0.3s;
-  animation: fadeIn 2s ease forwards;
 }
 
 .btn:hover {
@@ -92,6 +94,7 @@ nav ul li a:hover {
   color: #fff;
 }
 
+/* SECTIONS */
 section {
   padding: 100px 50px;
 }
@@ -110,12 +113,7 @@ section h2 {
   margin: 0 auto;
 }
 
-.about p {
-  text-align: center;
-  max-width: 800px;
-  margin: 0 auto;
-}
-
+/* PROJECTS */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -126,47 +124,29 @@ section h2 {
   background: #111;
   border-radius: 10px;
   overflow: hidden;
-  transition: 0.5s;
-  transform: translateY(50px);
-  opacity: 0;
-  animation: slideUp 0.8s forwards;
-}
-
-.project-card:nth-child(1) {
-  animation-delay: 0.2s;
-}
-.project-card:nth-child(2) {
-  animation-delay: 0.4s;
-}
-.project-card:nth-child(3) {
-  animation-delay: 0.6s;
+  transition: 0.4s;
 }
 
 .project-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 10px 20px rgba(0, 255, 255, 0.3);
+  box-shadow: 0 10px 20px rgba(0,255,255,.3);
 }
 
 .project-img img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  transition: transform 0.5s;
-}
-
-.project-card:hover .project-img img {
-  transform: scale(1.05);
 }
 
 .project-card h3 {
   padding: 20px;
-  font-size: 1.5rem;
 }
 
 .project-card p {
   padding: 0 20px 20px;
 }
 
+/* CONTACT */
 .contact form {
   display: flex;
   flex-direction: column;
@@ -184,164 +164,160 @@ section h2 {
   color: #fff;
 }
 
-.contact button {
-  padding: 15px;
-  border: none;
-  background: #00ffff;
-  color: #000;
-  font-weight: 600;
-  border-radius: 50px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.contact button:hover {
-  background: #00cfcf;
-  color: #fff;
-}
-
+/* FOOTER */
 footer {
   text-align: center;
   padding: 30px;
   background: #111;
-  margin-top: 50px;
+}
+.contact button,
+.btn {
+  padding: 14px 40px;
+  border: none;
+  background: linear-gradient(135deg, #00ffff, #00cfcf);
+  color: #000;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: all 0.35s ease;
+  box-shadow: 0 0 0 rgba(0, 255, 255, 0);
 }
 
-/* Animations */
-@keyframes fadeInDown {
-  0% {
-    opacity: 0;
-    transform: translateY(-50px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.contact button:hover,
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0, 255, 255, 0.4);
+  background: linear-gradient(135deg, #00cfcf, #00ffff);
+  color: #000;
 }
 
-@keyframes fadeInUp {
-  0% {
-    opacity: 0;
-    transform: translateY(50px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.contact button:active,
+.btn:active {
+  transform: scale(0.96);
 }
-
-@keyframes fadeIn {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
-  }
-}
-
-@keyframes slideUp {
-  0% {
-    opacity: 0;
-    transform: translateY(50px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* 800px gacha */
-@media (max-width: 800px) {
+@media (max-width: 900px) {
   header {
     padding: 15px 30px;
   }
-  .hero h2 {
-    font-size: 2.5rem;
+
+  header h1 {
+    font-size: 1.6rem;
   }
+
+  .hero h2 {
+    font-size: 2.4rem;
+  }
+
   .hero p {
     font-size: 1.1rem;
   }
-  .projects-grid {
-    gap: 20px;
+
+  section {
+    padding: 80px 30px;
   }
 }
 
-/* 700px gacha */
 @media (max-width: 700px) {
   header {
     flex-direction: column;
     text-align: center;
   }
+
   nav ul {
     flex-direction: column;
   }
+
   nav ul li {
     margin: 10px 0;
   }
+
   .hero h2 {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
+
   .hero p {
     font-size: 1rem;
   }
 }
 
-/* 600px gacha */
-@media (max-width: 600px) {
-  section {
-    padding: 70px 20px;
-  }
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-  .hero h2 {
-    font-size: 2rem;
-  }
-  .hero p {
-    font-size: 0.95rem;
-  }
-}
-
-/* 500px gacha */
 @media (max-width: 500px) {
   header h1 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
   }
-  .btn {
-    padding: 10px 25px;
+
+  .btn,
+  .contact button {
+    padding: 12px 28px;
     font-size: 0.9rem;
   }
+
   .contact input,
   .contact textarea {
     padding: 12px;
   }
+
+  section {
+    padding: 70px 20px;
+  }
 }
 
-/* 400px gacha */
-@media (max-width: 400px) {
+@media (max-width: 350px) {
   .hero h2 {
-    font-size: 1.8rem;
+    font-size: 1.6rem;
   }
+
   .hero p {
     font-size: 0.9rem;
   }
-  section {
-    padding: 50px 15px;
-  }
+}
+/* ===== MOBILE MENU ===== */
+#menu-toggle {
+  display: none;
 }
 
-/* 300px gacha */
-@media (max-width: 300px) {
-  .hero h2 {
-    font-size: 1.5rem;
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.menu-icon span {
+  width: 28px;
+  height: 3px;
+  background: #00ffff;
+  margin: 5px 0;
+  transition: 0.3s;
+}
+
+/* ===== MEDIA ===== */
+@media (max-width: 700px) {
+  .menu-icon {
+    display: flex;
   }
-  .hero p {
-    font-size: 0.8rem;
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    background: #000;
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.4s ease;
   }
-  header ul li {
-    margin: 5px 0;
+
+  nav ul {
+    flex-direction: column;
+    text-align: center;
   }
-  section {
-    padding: 40px 10px;
+
+  nav ul li {
+    margin: 20px 0;
+  }
+
+  #menu-toggle:checked ~ nav {
+    max-height: 400px;
   }
 }
